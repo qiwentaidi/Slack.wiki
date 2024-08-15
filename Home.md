@@ -4,9 +4,7 @@
 子级菜单项的icon表示首页会显示的图标，在[图标库](https://www.streamlinehq.com/icons/plump-duo-style?icon=ico_u2LnZo0gcR2eGaqG%3Fauth%3Dsign-up%3Fauth%3Dsign-up%3Fauth%3Dsign-up)中选取，放置在public/app路径下
 <img width="1284" alt="image" src="https://github.com/user-attachments/assets/070fa251-fadf-426a-8c7f-be2eafee4216">
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/8e210a3a-a45a-4458-b7d9-434bfe9108e5">
-
-<img width="355" alt="image" src="https://github.com/qiwentaidi/Slack/assets/104491549/d8899893-89ec-4ba3-b0ea-9dd4125adb6f">
-* 增加完成后就会在侧边栏出现新的路由
-<img width="694" alt="image" src="https://github.com/qiwentaidi/Slack/assets/104491549/0799c1a7-5638-48c6-80f8-3ddc3bab0610">
-
+2. 创建页面文件 <br />
+在views文件夹下创建对应的文件夹和vue文件即可，脚本语言必须为typescript
+<img width="406" alt="image" src="https://github.com/user-attachments/assets/834e74dc-cfc9-4e04-a023-254f441d2fb3">
 
