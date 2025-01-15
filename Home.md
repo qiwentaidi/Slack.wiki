@@ -1,5 +1,3 @@
-Welcome to the Slack wiki!
-
 # 支持的平台
 
 - Windows 10/11 AMD64/ARM64
