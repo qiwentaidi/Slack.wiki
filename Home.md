@@ -9,9 +9,9 @@
 
 ## 安装依赖
 
-- Go 1.21+
+- Go 1.23+
 - Node.js 18+
-- Wails 2.92+  `go install github.com/wailsapp/wails/v2/cmd/wails@latest`
+- Wails 2.92  `go install github.com/wailsapp/wails/v2/cmd/wails@v2.9.2`
 
 ### Linux
 
